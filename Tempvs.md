@@ -1,1 +1,0 @@
-A social network for the ones who is fond of historical reenactment.
